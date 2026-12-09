@@ -1,8 +1,8 @@
 {
-    "version":  "6.1",
+    "version":  "6.2",
     "platform":  "windows",
     "channel":  "stable",
-    "download_url":  "https://github.com/jsoaresrn/coruja-news-updates/releases/download/v6.1/Instalar_Coruja_News_6_1.exe",
-    "sha256":  "ba7e1661fbfbaf4612a14d177806cbbb7865cbe66808d3decdbcb9170a423d5e",
-    "notes":  "Coruja News 6.1: melhorias no login, sugestao de e-mails, salvamento de senhas e melhorias na instalacao."
+    "download_url":  "https://github.com/jsoaresrn/coruja-news-updates/releases/download/v6.2/Instalar_Coruja_News_6_2.exe",
+    "sha256":  "37382ABB24D7B59FFCD4455C3A72983A40B4A1CBE25896BBAF988CC9098F927B",
+    "notes":  "Coruja News 6.2: melhorias no monitoramento, pesquisa personalizada, classificacao de noticias, integracao central e instalacao."
 }
