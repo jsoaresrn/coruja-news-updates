@@ -1,9 +1,8 @@
-
 {
-  "version": "6.3",
-  "platform": "windows",
-  "channel": "stable",
-  "download_url": "https://github.com/jsoaresrn/coruja-news-updates/releases/download/v6.3/Instalar_Coruja_News_6_3.exe",
-  "sha256": "C2E12DDD0935F6918AC79A7116D3EDFBF4AA1902E157ADA959DF7850550161E2",
-  "notes": "Coruja News 6.3: melhorias na estabilidade, autenticacao, reconexao automatica, renovacao de sessao e diagnostico."
+    "version":  "6.4",
+    "platform":  "windows",
+    "channel":  "stable",
+    "download_url":  "https://github.com/jsoaresrn/coruja-news-updates/releases/download/v6.4/Instalar_Coruja_News_6_4.exe",
+    "sha256":  "01686A86D90D5493AD17518A951F56DCF810190F0BF338710BD9D8A8B3D46D24",
+    "notes":  "Coruja News 6.4: corrige falha de inicializacao relacionada ao diretorio de logs, preservando dados e configuracoes locais."
 }
